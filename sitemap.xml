@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://denvercoloradothingstodo.com/</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://denvercoloradothingstodo.com/denver-itinerary/</loc>
@@ -34,7 +34,7 @@
   </url>
   <url>
     <loc>https://denvercoloradothingstodo.com/denver-in-winter/</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://denvercoloradothingstodo.com/denver-mountain-parks/</loc>
@@ -88,4 +88,6 @@
     <loc>https://denvercoloradothingstodo.com/terms/</loc>
     <lastmod>2026-10-10</lastmod>
   </url>
+  <url><loc>https://denvercoloradothingstodo.com/denver-holiday-lights-2026/</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://denvercoloradothingstodo.com/national-western-stock-show-2027/</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
 </urlset>
