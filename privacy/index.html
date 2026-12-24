@@ -96,6 +96,10 @@
 <!-- savelist v1.0.0 -->
 <link rel="stylesheet" href="/assets/savelist/savelist.min.css?v=1.0.0">
 <script defer src="/assets/savelist/savelist.min.js?v=1.0.0" data-site-name="Denver Colorado Things To Do" data-mode="trip" data-accent="#1f5f8b"></script>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<link rel="manifest" href="/site.webmanifest">
+<script src="/install.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
@@ -124,7 +128,7 @@
 
 <h2>Information we collect</h2>
 <h3>Information you send us</h3>
-<p>If you use the contact form, we receive the name, email address and message you enter, along with the page you sent it from. The form is processed by FormSubmit, a third-party form service, which delivers the message to our inbox. We use this information only to respond to you and to improve the site. We do not sell it or add you to a marketing list.</p>
+<p>If you use the contact form, we receive the name, email address and message you enter, along with the page you sent it from. Form messages go straight to our own lead server, not to a third-party form service. We use this information only to respond to you and to improve the site. We do not sell it or add you to a marketing list.</p>
 <h3>Information collected automatically</h3>
 <p>Like most websites, our hosting provider and any analytics or advertising services may automatically receive standard technical information such as your IP address, browser type, device type, referring page and the pages you view. This information is used to operate the site, keep it secure, understand which guides are useful and display advertising.</p>
 
@@ -177,6 +181,7 @@
       <p class="ftr-credit" style="margin:0">Site by <a href="https://eyetoad.com/" rel="nofollow">Eye To Ad Media</a></p>
     </div>
   </div>
+<div class="site-util" style="padding:14px 16px;text-align:center;font-size:14px;line-height:1.6"><a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/accessibility/">Accessibility</a></div>
 </footer>
 <script src="/assets/site.js" defer></script>
 </body>

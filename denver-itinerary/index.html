@@ -355,10 +355,10 @@
 :root{
   --blue:#1657c8;
   --blue-deep:#0d3a8c;
-  --red:#e4322b;
+  --red:#d22a23;
   --gold:#ffc42e;
-  --orange:#ff6b2c;
-  --green:#17a66b;
+  --orange:#bf4710;
+  --green:#10794e;
   --violet:#7b2cbf;
   --ink:#12172b;
   --ink-soft:#3d4468;
@@ -846,6 +846,10 @@ tbody tr:last-child td{border-bottom:0}
 <!-- savelist v1.0.0 -->
 <link rel="stylesheet" href="/assets/savelist/savelist.min.css?v=1.0.0">
 <script defer src="/assets/savelist/savelist.min.js?v=1.0.0" data-site-name="Denver Colorado Things To Do" data-mode="trip" data-accent="#1f5f8b"></script>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<link rel="manifest" href="/site.webmanifest">
+<script src="/install.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
@@ -923,7 +927,7 @@ tbody tr:last-child td{border-bottom:0}
       <p class="lede">Nine plans, one table. Find your row, then jump to it.</p>
     </div>
 
-    <div class="tablewrap panel" style="margin-top:30px">
+    <div class="tablewrap panel" tabindex="0" role="region" aria-label="Comparison table" style="margin-top:30px">
       <table>
         <caption>Choose a Denver plan by time, budget and company</caption>
         <thead>
@@ -985,7 +989,7 @@ tbody tr:last-child td{border-bottom:0}
         <li class="stop-violet">
           <span class="when">1:30 &ndash; 4:00 p.m.</span>
           <span class="what">Denver Art Museum</span>
-          <p>The Hamilton Building's angular titanium exterior is worth ten minutes before you go in. Inside, prioritise the Indigenous Arts of North America galleries and the Latin American collection &mdash; those are the holdings you will not find assembled this way elsewhere.</p>
+          <p>The Hamilton Building's angular titanium exterior is worth ten minutes before you go in. Inside, prioritize the Indigenous Arts of North America galleries and the Latin American collection &mdash; those are the holdings you will not find assembled this way elsewhere.</p>
           <p>Two notes that decide your day: the campus is closed on Wednesdays, and general admission is free every day for everyone 18 and under. If it is Wednesday, swap in the History Colorado Center or the Clyfford Still Museum, both within the same few blocks.</p>
         </li>
         <li class="stop-blue">
@@ -1393,7 +1397,7 @@ tbody tr:last-child td{border-bottom:0}
       <p class="lede" style="color:rgba(255,255,255,.9)">Estimates per adult, in 2026 dollars, excluding lodging. Attraction pricing changes &mdash; treat these as planning figures, not quotes.</p>
     </div>
 
-    <div class="tablewrap panel" style="margin-top:30px">
+    <div class="tablewrap panel" tabindex="0" role="region" aria-label="Comparison table" style="margin-top:30px">
       <table>
         <caption>Daily budget ranges for a Denver visit</caption>
         <thead>
@@ -1535,7 +1539,7 @@ tbody tr:last-child td{border-bottom:0}
       </details>
       <details class="faq">
         <summary>Can you do Denver without a car?</summary>
-        <div class="a"><p>Yes for downtown, RiNo, the Golden Triangle and Capitol Hill. The A Line connects the airport to Union Station in about 37 minutes and the 16th Street FreeRide shuttle is free. Red Rocks, Golden, Boulder and the mountains realistically require a rental car or an organised tour.</p></div>
+        <div class="a"><p>Yes for downtown, RiNo, the Golden Triangle and Capitol Hill. The A Line connects the airport to Union Station in about 37 minutes and the 16th Street FreeRide shuttle is free. Red Rocks, Golden, Boulder and the mountains realistically require a rental car or an organized tour.</p></div>
       </details>
       <details class="faq">
         <summary>What is a good three-day Denver itinerary?</summary>
@@ -1577,6 +1581,7 @@ tbody tr:last-child td{border-bottom:0}
       <p class="ftr-credit" style="margin:0">Site by <a href="https://eyetoad.com/" rel="nofollow">Eye To Ad Media</a></p>
     </div>
   </div>
+<div class="site-util" style="padding:14px 16px;text-align:center;font-size:14px;line-height:1.6"><a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/accessibility/">Accessibility</a></div>
 </footer>
 
 <script>

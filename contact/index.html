@@ -96,6 +96,10 @@
 <!-- savelist v1.0.0 -->
 <link rel="stylesheet" href="/assets/savelist/savelist.min.css?v=1.0.0">
 <script defer src="/assets/savelist/savelist.min.js?v=1.0.0" data-site-name="Denver Colorado Things To Do" data-mode="trip" data-accent="#1f5f8b"></script>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<link rel="manifest" href="/site.webmanifest">
+<script src="/install.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
@@ -133,7 +137,7 @@
 <div class="field"><label for="c_page">Page this is about <span class="hint">(optional)</span></label><input type="text" id="c_page" name="page_about" placeholder="For example, the Red Rocks guide"></div>
 <div class="field"><label for="c_msg">Message</label><textarea id="c_msg" name="message" required></textarea></div>
 <button class="btn btn-blue" type="submit" style="width:100%">Send message</button>
-<p class="formnote">Messages are delivered by FormSubmit to the site publisher's inbox. We use your email only to reply. See our <a href="/privacy/">privacy policy</a>.</p>
+<p class="formnote">Form messages go straight to our own lead server, not to a third-party form service. We use your email only to reply. See our <a href="/privacy/">privacy policy</a>.</p>
 <div class="formmsg" id="contactMsg" role="status" aria-live="polite"></div>
 </form>
 </div>
@@ -164,6 +168,7 @@
       <p class="ftr-credit" style="margin:0">Site by <a href="https://eyetoad.com/" rel="nofollow">Eye To Ad Media</a></p>
     </div>
   </div>
+<div class="site-util" style="padding:14px 16px;text-align:center;font-size:14px;line-height:1.6"><a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/accessibility/">Accessibility</a></div>
 </footer>
 <script src="/assets/site.js" defer></script>
 <script>
@@ -179,7 +184,7 @@
     for(var i=0;i<req.length;i++){var v=(req[i].value||'').trim(); if(!v||(req[i].type==='email'&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v))){show(false,'Please fill in your name, a valid email address and a message.');req[i].focus();return;}}
     btn.disabled=true; var label=btn.textContent; btn.textContent='Sending…';
     var data=new FormData(form); data.append('page',location.href);
-    fetch('https://formsubmit.co/ajax/info@eyetoad.com',{method:'POST',headers:{'Accept':'application/json'},body:data})
+    fetch('https://clients.eyetoad.com/lead/send.php',{method:'POST',headers:{'Accept':'application/json'},body:data})
       .then(function(r){if(!r.ok) throw 0; return r.json();})
       .then(function(j){if(j&&(j.success===false||j.success==='false')) throw 0; show(true,'Thanks. Your message was sent and we will reply by email.'); form.reset();})
       .catch(function(){show(false,'Sorry, that did not go through. Please email info@eyetoad.com directly.');})

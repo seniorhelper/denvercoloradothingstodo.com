@@ -75,3 +75,5 @@
   .glance{padding:16px}
 }
 .plan-badge{white-space:normal;display:inline-block;max-width:100%}
+.pop .lbl{opacity:1!important}.pop-red .lbl,.pop-green .lbl{color:#fff!important}.pop-gold h3,.pop-gold h4,.pop-gold p,.pop-gold li{color:var(--ink)!important}.pop p a{color:inherit;text-decoration:underline}.pop-blue .lbl,.pop-violet .lbl{color:#fff}#altitude .panel.flipped>div .eyebrow{color:#ffe08a}
+.sec-blue .eyebrow{color:#ffe08a!important}

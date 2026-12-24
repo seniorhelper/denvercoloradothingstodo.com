@@ -5,10 +5,10 @@
 :root{
   --blue:#1657c8;
   --blue-deep:#0d3a8c;
-  --red:#e4322b;
+  --red:#d22a23;
   --gold:#ffc42e;
-  --orange:#ff6b2c;
-  --green:#17a66b;
+  --orange:#bf4710;
+  --green:#10794e;
   --violet:#7b2cbf;
   --ink:#12172b;
   --ink-soft:#3d4468;
@@ -226,7 +226,7 @@ li{margin-bottom:.5em}
 .pop .num{
   font-family:var(--font-mono); font-size:2.2rem; font-weight:700; line-height:1; display:block; margin-bottom:6px;
 }
-.pop .lbl{font-family:var(--font-mono); font-size:.74rem; letter-spacing:.14em; text-transform:uppercase; opacity:.85}
+.pop .lbl{font-family:var(--font-mono); font-size:.74rem; letter-spacing:.14em; text-transform:uppercase; opacity:1}
 
 /* ---------- BIG INFOGRAPHIC ---------- */
 .infographic{

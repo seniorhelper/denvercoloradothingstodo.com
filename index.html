@@ -308,10 +308,10 @@
 :root{
   --blue:#1657c8;
   --blue-deep:#0d3a8c;
-  --red:#e4322b;
+  --red:#d22a23;
   --gold:#ffc42e;
-  --orange:#ff6b2c;
-  --green:#17a66b;
+  --orange:#bf4710;
+  --green:#10794e;
   --violet:#7b2cbf;
   --ink:#12172b;
   --ink-soft:#3d4468;
@@ -756,6 +756,10 @@ tbody tr:last-child td{border-bottom:0}
 <!-- savelist v1.0.0 -->
 <link rel="stylesheet" href="/assets/savelist/savelist.min.css?v=1.0.0">
 <script defer src="/assets/savelist/savelist.min.js?v=1.0.0" data-site-name="Denver Colorado Things To Do" data-mode="trip" data-accent="#1f5f8b"></script>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<link rel="manifest" href="/site.webmanifest">
+<script src="/install.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
@@ -1261,7 +1265,7 @@ tbody tr:last-child td{border-bottom:0}
       </div>
       <div class="rank-body">
         <p>Denver supports professional baseball, football, basketball, hockey and soccer, and three of the venues sit close enough to downtown to walk or shuttle to. Which one you catch depends entirely on the calendar, so check dates before you build a trip around it.</p>
-        <p><strong>Coors Field</strong> is the one to prioritise if the season lines up. It opened in 1995 in Lower Downtown, and unlike most modern stadiums it is embedded in the neighborhood rather than surrounded by parking. It also contains the best piece of Denver trivia in any building: one row of seats in the upper deck is purple instead of green, marking the exact 5,280-foot elevation line. You can buy a ticket in the mile-high row.</p>
+        <p><strong>Coors Field</strong> is the one to prioritize if the season lines up. It opened in 1995 in Lower Downtown, and unlike most modern stadiums it is embedded in the neighborhood rather than surrounded by parking. It also contains the best piece of Denver trivia in any building: one row of seats in the upper deck is purple instead of green, marking the exact 5,280-foot elevation line. You can buy a ticket in the mile-high row.</p>
         <p><strong>Ball Arena</strong> hosts the Nuggets and the Avalanche and sits just west of downtown near the Auraria Campus, walkable from Union Station along the 16th Street corridor. <strong>Empower Field at Mile High</strong> hosts the Broncos and is three tenths of a mile from Meow Wolf, which means Broncos home dates make that whole district expensive and crowded &mdash; useful to know whether you are going to the game or avoiding it. The Colorado Rapids play at Dick's Sporting Goods Park in Commerce City, which needs a car or transit connection.</p>
         <p>Even without tickets, LoDo on a game day is an experience: the blocks around Coors Field between Blake, Market and Larimer fill with patios, and the walk from Union Station to the ballpark takes about ten minutes.</p>
         <div class="factbar">
@@ -1428,7 +1432,7 @@ tbody tr:last-child td{border-bottom:0}
       <p class="lede">You can do a downtown-only trip without renting a car. You cannot do Red Rocks, Golden or the mountains without one, or without a tour.</p>
     </div>
 
-    <div class="tablewrap panel" style="margin-top:30px">
+    <div class="tablewrap panel" tabindex="0" role="region" aria-label="Comparison table" style="margin-top:30px">
       <table>
         <caption>Denver transport options at a glance</caption>
         <thead>
@@ -1509,7 +1513,7 @@ tbody tr:last-child td{border-bottom:0}
       <p class="lede">Short version: September. Long version below.</p>
     </div>
 
-    <div class="tablewrap panel" style="margin-top:30px">
+    <div class="tablewrap panel" tabindex="0" role="region" aria-label="Comparison table" style="margin-top:30px">
       <table>
         <caption>Denver month by month, for visitors</caption>
         <thead>
@@ -1525,7 +1529,7 @@ tbody tr:last-child td{border-bottom:0}
           <tr><td><strong>July</strong></td><td>Hot afternoons, and the monsoon pattern brings short violent thunderstorms most days.</td><td>You plan outdoor activity for the morning and something indoors after 2 p.m.</td></tr>
           <tr><td><strong>August</strong></td><td>Same as July, plus Colorado Day on the first. In 2026 that was the state's 150th anniversary.</td><td>You want festivals and you tolerate heat.</td></tr>
           <tr><td><strong>September</strong></td><td>The best month. Warm days, cool nights, thinning crowds, aspens turning in the high country late in the month, mural festivals in RiNo.</td><td>You only get one trip and want the odds in your favour.</td></tr>
-          <tr><td><strong>October</strong></td><td>Crisp and clear. Denver hosts the Great American Beer Festival each fall, and Oktoberfest celebrations run through the month.</td><td>You are here for beer, colour and cool weather.</td></tr>
+          <tr><td><strong>October</strong></td><td>Crisp and clear. Denver hosts the Great American Beer Festival each fall, and Oktoberfest celebrations run through the month.</td><td>You are here for beer, color and cool weather.</td></tr>
           <tr><td><strong>November</strong></td><td>Quiet and cheap until Thanksgiving. Denver Arts Week brings a free Night at the Museums evening.</td><td>You want museums without lines.</td></tr>
           <tr><td><strong>December</strong></td><td>Zoo Lights, the holiday market at Union Station, the Nutcracker, fireworks on New Year's Eve.</td><td>You are travelling with family and want lights and ritual.</td></tr>
         </tbody>
@@ -1644,10 +1648,10 @@ tbody tr:last-child td{border-bottom:0}
 
     <figure class="infographic panel" style="max-width:900px; margin:30px auto 0">
       <img src="/images/opt/denver-things-to-do-1200.jpg" width="1200" height="800" alt="Autumn trail through golden aspen and pine forest in the Colorado foothills west of Denver" loading="lazy" decoding="async">
-      <figcaption class="figcap">Aspen colour in the foothills, late September &mdash; roughly an hour from downtown Denver.</figcaption>
+      <figcaption class="figcap">Aspen color in the foothills, late September &mdash; roughly an hour from downtown Denver.</figcaption>
     </figure>
 
-    <div class="tablewrap panel" style="margin-top:30px">
+    <div class="tablewrap panel" tabindex="0" role="region" aria-label="Comparison table" style="margin-top:30px">
       <table>
         <caption>Day trips ranked by drive time from downtown Denver</caption>
         <thead>
@@ -1775,6 +1779,7 @@ tbody tr:last-child td{border-bottom:0}
       <p class="ftr-credit" style="margin:0">Site by <a href="https://eyetoad.com/" rel="nofollow">Eye To Ad Media</a></p>
     </div>
   </div>
+<div class="site-util" style="padding:14px 16px;text-align:center;font-size:14px;line-height:1.6"><a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/accessibility/">Accessibility</a></div>
 </footer>
 
 <script>
